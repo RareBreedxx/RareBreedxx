@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Yinka Fadoju
+# 👋 Hi, I'm Damilola Adeniji
 
 ### 🚀 Cloud & DevOps Engineer | AWS | Terraform | Kubernetes | CI/CD Automation
 
@@ -107,7 +107,7 @@ I design and build **production-style cloud infrastructure**, automate deploymen
 
 ## 📊 GitHub Stats
 
-![Yinka's GitHub stats](https://github-readme-stats.vercel.app/api?username=RareBreedxx&show_icons=true&theme=dark)
+![Damilola's GitHub stats](https://github-readme-stats.vercel.app/api?username=RareBreedxx&show_icons=true&theme=dark)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=RareBreedxx&theme=dark)
 
@@ -115,9 +115,8 @@ I design and build **production-style cloud infrastructure**, automate deploymen
 
 ## 🌍 Connect With Me
 
-- 🔗 LinkedIn: https://www.linkedin.com/in/yinka-fadoju  
-- 📧 Email: o.fadoju@yahoo.com  
-- 📍 Ontario, Canada  
+- 📧 Email: o.adeniji400@gmail.com
+- 📍 Texas, United States
 
 ---
 
